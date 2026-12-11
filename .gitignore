@@ -31,5 +31,13 @@ fp-info-cache
 # Logos folders
 logos.pretty
 
+# References
+parts.pretty/References
+parts.3dshapes/References
+
+# Specific libraries
+espressif*
+seeedxiao*
+
 # Old folders
 OLD
