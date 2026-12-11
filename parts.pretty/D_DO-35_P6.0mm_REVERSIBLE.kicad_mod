@@ -1,0 +1,460 @@
+(footprint "D_DO-35_P6.0mm_REVERSIBLE"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=10.16mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
+	(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 10.16mm  length 4mm diameter 2mm")
+	(property "Reference" "REF**"
+		(at 3.01 -2.12 0)
+		(layer "F.SilkS")
+		(uuid "39634656-7142-49eb-bf90-9de58905a22e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "D_DO-35_P6.0mm_REVERSIBLE"
+		(at 3.01 2.12 0)
+		(layer "F.Fab")
+		(uuid "b94cb2f2-d212-4dcc-9537-da5b28eae65f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "aab54c41-01f3-4aa4-a7a4-dbc7214ead6c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "55579740-bdd2-418d-a2d9-c013934e416e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "diode/THT"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "0f03a47c-8fda-48b6-bf78-7185f39de904")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.21 -0.649999)
+		(end -1.21 0.65)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e45575a8-1df2-4ecc-964a-9ac83f642c62")
+	)
+	(fp_line
+		(start -0.71 -1.15)
+		(end 6.69 -1.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0c23ac57-6f5a-4116-927c-d7122a44c56c")
+	)
+	(fp_line
+		(start 2.6 -0.5)
+		(end 2.6 0.5)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "74359b39-02ba-4991-a48e-15935726f9f5")
+	)
+	(fp_line
+		(start 2.6 0)
+		(end 1.2 0)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0d0128a6-f968-41b3-af2c-652e4f9828aa")
+	)
+	(fp_line
+		(start 3.54 -0.587501)
+		(end 2.6 0)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "70421779-ed9f-43ba-8c94-9a591325c66a")
+	)
+	(fp_line
+		(start 3.54 -0.587501)
+		(end 3.54 0.587501)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "8a2ad416-f830-4130-9c2e-d61097bcb8dd")
+	)
+	(fp_line
+		(start 3.54 0.587501)
+		(end 2.6 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "36cf5c0b-14d2-48c9-8785-12172961d746")
+	)
+	(fp_line
+		(start 4.8 0)
+		(end 3.54 0)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4da03d14-e773-4bb6-a655-7cb4916e7edc")
+	)
+	(fp_line
+		(start 6.69 1.15)
+		(end -0.71 1.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9a24a0e8-c6b2-4aa3-b71f-dcf1d93b7195")
+	)
+	(fp_line
+		(start 7.19 -0.65)
+		(end 7.19 0.65)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "60b01c09-67fa-41a3-8838-d11aa170c9bf")
+	)
+	(fp_arc
+		(start -1.21 -0.65)
+		(mid -1.063553 -1.003553)
+		(end -0.71 -1.15)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "3cb7f6ae-5f9e-414e-b4b3-11b06d808134")
+	)
+	(fp_arc
+		(start -0.71 1.15)
+		(mid -1.063553 1.003553)
+		(end -1.21 0.65)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "fd7fe341-efd7-43e8-bcd4-a4c8aff217a0")
+	)
+	(fp_arc
+		(start 6.69 -1.15)
+		(mid 7.043553 -1.003553)
+		(end 7.19 -0.65)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0b476c66-3504-498f-807c-7e01a1f4ab7c")
+	)
+	(fp_arc
+		(start 7.19 0.65)
+		(mid 7.043553 1.003553)
+		(end 6.69 1.15)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0678c496-b132-4b2f-9350-4318d2f08035")
+	)
+	(fp_line
+		(start -1.21 -0.65)
+		(end -1.21 0.65)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "B.SilkS")
+		(uuid "2f129981-12e5-4abb-ad34-531e63738985")
+	)
+	(fp_line
+		(start -0.71 1.15)
+		(end 6.69 1.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "B.SilkS")
+		(uuid "55a047ba-b083-4b8b-96b1-e94b61d2ad49")
+	)
+	(fp_line
+		(start 2.6 0)
+		(end 1.2 0)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "50276b83-d657-48b4-b1d9-1ac252884cce")
+	)
+	(fp_line
+		(start 2.6 0.5)
+		(end 2.6 -0.5)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "2fb1e55f-8091-42e9-88ed-fbc7aced32ed")
+	)
+	(fp_line
+		(start 3.54 -0.587501)
+		(end 2.6 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "B.SilkS")
+		(uuid "bcde3b05-f51a-498a-a71f-11d526273113")
+	)
+	(fp_line
+		(start 3.54 0.587501)
+		(end 2.6 0)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "49334221-7f58-4bc8-940e-7a10ba03cc22")
+	)
+	(fp_line
+		(start 3.54 0.587501)
+		(end 3.54 -0.587501)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "ff026400-e1b0-4171-ae0e-9dc19b8532a6")
+	)
+	(fp_line
+		(start 4.8 0)
+		(end 3.54 0)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "7fd94c28-6d2a-481f-bdc6-58cfcd1414b8")
+	)
+	(fp_line
+		(start 6.69 -1.15)
+		(end -0.71 -1.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "B.SilkS")
+		(uuid "87409d6a-41c6-43df-9556-0653069ee5d7")
+	)
+	(fp_line
+		(start 7.19 -0.649999)
+		(end 7.19 0.65)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "B.SilkS")
+		(uuid "f92ea031-b802-45de-8c49-7d09a3925901")
+	)
+	(fp_arc
+		(start -1.21 -0.65)
+		(mid -1.063553 -1.003553)
+		(end -0.71 -1.15)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "b37b0a13-07c0-4e9b-915d-ed61315e3149")
+	)
+	(fp_arc
+		(start -0.71 1.15)
+		(mid -1.063553 1.003553)
+		(end -1.21 0.65)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "a6c636f1-84c2-463f-bc12-9952435ae3c5")
+	)
+	(fp_arc
+		(start 6.69 -1.15)
+		(mid 7.043553 -1.003553)
+		(end 7.19 -0.65)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "23080482-3791-42aa-b89d-7a5a2471de78")
+	)
+	(fp_arc
+		(start 7.19 0.65)
+		(mid 7.043553 1.003553)
+		(end 6.69 1.15)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "a8bd2018-49bf-4c18-8717-3c721a4ed65a")
+	)
+	(fp_rect
+		(start -1 -1.15)
+		(end 7 1.15)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+		(uuid "80a31629-c251-4090-b468-a0760f3e157d")
+	)
+	(fp_rect
+		(start -1 -1.15)
+		(end 7 1.15)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "d7942e49-f5e7-4541-a3f8-16ef2d64557a")
+	)
+	(fp_rect
+		(start 1 -1)
+		(end 5 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.Fab")
+		(uuid "ad109fbb-2feb-4c86-bc02-dc93819dd2f3")
+	)
+	(fp_rect
+		(start 1 -1)
+		(end 5 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a593a513-75c0-4213-b053-86172c262d17")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 3.01 0 0)
+		(layer "F.Fab")
+		(uuid "89857321-ceb6-4318-81f3-070beacbed90")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15625)
+		(teardrops
+			(best_length_ratio 0.3)
+			(max_length 1)
+			(best_width_ratio 0.8)
+			(max_width 2)
+			(curved_edges yes)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "5ff20cf0-bc85-4f39-bd6d-1d83f9e069c7")
+	)
+	(pad "2" thru_hole circle
+		(at 6 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(teardrops
+			(best_length_ratio 0.4)
+			(max_length 1)
+			(best_width_ratio 0.8)
+			(max_width 2)
+			(curved_edges yes)
+			(filter_ratio 0.9)
+			(enabled yes)
+			(allow_two_segments yes)
+			(prefer_zone_connections yes)
+		)
+		(uuid "9c956b4e-d452-46c0-b20c-b2717ff1a6fe")
+	)
+	(embedded_fonts no)
+	(model "${CUSTOM_PARTS_LIBRARY_DIR}/parts.3dshapes/DO-35.step"
+		(offset
+			(xyz 1 0 1)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
