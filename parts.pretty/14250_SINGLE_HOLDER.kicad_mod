@@ -1,0 +1,294 @@
+(footprint "14250_SINGLE_HOLDER"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Battery holder, Keystone 1042, battery type 1x18650, http://www.keyelco.com/product.cfm/product_id/918")
+	(tags "horizontal single")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "89fe79d2-b8ba-42db-9f8d-68ceba437c89")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "14250_SINGLE_HOLDER"
+		(at 0 11.53 0)
+		(layer "F.Fab")
+		(uuid "96f53e10-49c6-4905-bd5d-4ba96371c7d6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0288d45d-3cd2-454a-96e0-d8c1c0cd89a6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2fdb3997-56ae-41c5-a83a-9b71eed35549")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "battery"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "85948924-d76d-444b-b350-c69be08c80f9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -17.79 -8)
+		(end 17.79 -8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bbb62ced-12d9-4de0-abed-4cabcd4468b6")
+	)
+	(fp_line
+		(start -17.79 -3.51)
+		(end -17.79 -8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0a0df030-d3e5-4343-92e1-41b0d23625f0")
+	)
+	(fp_line
+		(start -17.79 8)
+		(end -17.79 3.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f943ac71-013a-4533-b825-fcb33a8283a8")
+	)
+	(fp_line
+		(start 17.79 -8)
+		(end 17.79 -3.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ed001957-cd9d-46c6-b190-554fde6a8daf")
+	)
+	(fp_line
+		(start 17.79 3.51)
+		(end 17.79 8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0774e846-a9ca-44a6-9db6-31808dd8d09c")
+	)
+	(fp_line
+		(start 17.79 8)
+		(end -17.79 8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1bd9181d-fc5b-4c7b-b510-4f24fe44ea70")
+	)
+	(fp_line
+		(start -22.84 -3.75)
+		(end -17.93 -3.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "93fa3761-5070-4c81-880d-140cbec496e7")
+	)
+	(fp_line
+		(start -22.84 3.75)
+		(end -22.84 -3.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8fa3559c-cdff-428a-ad48-d0789f9954ed")
+	)
+	(fp_line
+		(start -17.93 -8.15)
+		(end 17.93 -8.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "98ce4b3d-581a-4893-9032-6b648c0f168e")
+	)
+	(fp_line
+		(start -17.93 -3.75)
+		(end -17.93 -8.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "90ef1c28-4cd1-4cae-ac05-58dbb479b583")
+	)
+	(fp_line
+		(start -17.93 3.75)
+		(end -22.84 3.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6dac7f99-7fd9-4230-81a2-a9e241def618")
+	)
+	(fp_line
+		(start -17.93 8.15)
+		(end -17.93 3.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5763121d-fa09-41e6-99f1-6ef2badbd1d9")
+	)
+	(fp_line
+		(start 17.93 -8.15)
+		(end 17.93 -3.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3d00cbb2-6516-4cc9-a5b9-d6b5918886cb")
+	)
+	(fp_line
+		(start 17.93 -3.75)
+		(end 22.84 -3.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "568bf1e4-013e-4491-a5c5-a6e596c60c75")
+	)
+	(fp_line
+		(start 17.93 3.75)
+		(end 17.93 8.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5c636280-6925-48cc-94d2-97b074533c75")
+	)
+	(fp_line
+		(start 17.93 8.15)
+		(end -17.93 8.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "71e66348-ec7b-415d-b4df-608198c032d9")
+	)
+	(fp_line
+		(start 22.84 -3.75)
+		(end 22.84 3.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c41a8d68-8f60-4316-b6b5-d2f531daea53")
+	)
+	(fp_line
+		(start 22.84 3.75)
+		(end 17.93 3.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4ebf5934-4391-4d8d-be56-64c5e6d7c9c2")
+	)
+	(fp_rect
+		(start -17.43 -7.7)
+		(end 17.43 7.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "6f64f667-996d-4dff-ad04-b867344b1288")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "b904b00c-8d90-43b4-9bbe-1dd740e9e222")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -18.59 0)
+		(size 7.5 6.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.038462)
+		(uuid "35ab16f6-a5d5-4496-9d62-dd648638b16c")
+	)
+	(pad "2" smd roundrect
+		(at 18.59 0)
+		(size 7.5 6.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.038462)
+		(uuid "3c222929-83de-4b6c-8b4c-1bc2bc799eff")
+	)
+	(embedded_fonts no)
+	(model "${CUSTOM_PARTS_LIBRARY_DIR}/parts.3dshapes/14250_SINGLE_HOLDER.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
