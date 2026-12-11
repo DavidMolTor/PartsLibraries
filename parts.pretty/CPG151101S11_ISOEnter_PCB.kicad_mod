@@ -1,0 +1,254 @@
+(footprint "CPG151101S11_ISOEnter_PCB"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Cherry MX keyswitch, MX1A, ISO Enter, PCB mount, http://cherryamericas.com/wp-content/uploads/2014/12/mx_cat.pdf")
+	(tags "cherry mx keyswitch MX1A ISO enter PCB")
+	(property "Reference" "REF**"
+		(at -2.54 9.906 0)
+		(layer "F.SilkS")
+		(uuid "4b59eb7e-f8ac-4e0b-93b1-b0e3f1f13d94")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CPG151101S11_ISOEnter_PCB"
+		(at -2.286 13.208 0)
+		(layer "F.Fab")
+		(uuid "5349186f-a108-4423-8bc8-66afb7d351be")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "365a8d91-37b0-460d-aa0c-4ba9f463d5bf")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c503aa3d-efae-4eee-af41-e5c16eda70ad")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -19.20875 -13.97)
+		(end 9.36625 -13.97)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "0a94ab7d-9d24-4998-b3bb-d6afacba875a")
+	)
+	(fp_line
+		(start -19.20875 5.08)
+		(end -19.20875 -13.97)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "fd4f012e-9002-430b-b43c-ac7015728c18")
+	)
+	(fp_line
+		(start -14.44625 5.08)
+		(end -19.20875 5.08)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "368a7698-6e63-4022-ac87-0325c17e7c06")
+	)
+	(fp_line
+		(start -14.44625 24.13)
+		(end -14.44625 5.08)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "69604fa1-a6a8-4095-a56f-2ddb2048780f")
+	)
+	(fp_line
+		(start -9.525 -1.905)
+		(end 4.445 -1.905)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "3a7c2beb-613d-46a1-b339-b258b4fc7284")
+	)
+	(fp_line
+		(start -9.525 12.065)
+		(end -9.525 -1.905)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "06742259-142a-42e3-9010-4ad510a3c47c")
+	)
+	(fp_line
+		(start 4.445 -1.905)
+		(end 4.445 12.065)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "7e0e5780-9850-45af-93e5-f31d488cb63d")
+	)
+	(fp_line
+		(start 4.445 12.065)
+		(end -9.525 12.065)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "90f88d27-61c4-4987-81d6-99cc4f21a004")
+	)
+	(fp_line
+		(start 9.36625 -13.97)
+		(end 9.36625 24.13)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "c2f387ee-166b-4b63-b6f2-8ada14256649")
+	)
+	(fp_line
+		(start 9.36625 24.13)
+		(end -14.44625 24.13)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "c44c5baa-2428-4f18-9c75-5862e081e79f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -2.54 9.906 0)
+		(layer "F.Fab")
+		(uuid "015b442d-a52c-42bf-8a1e-d7817f2e1576")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at -9.54 -6.82)
+		(size 3.05 3.05)
+		(drill 3.05)
+		(layers "*.Cu" "*.Mask")
+		(uuid "fadc4666-0dcc-4628-bc4c-12e41fa348e3")
+	)
+	(pad "" np_thru_hole circle
+		(at -9.54 16.98)
+		(size 3.05 3.05)
+		(drill 3.05)
+		(layers "*.Cu" "*.Mask")
+		(uuid "915cbc09-94d5-4cd0-9be0-b3e35c8f9c9f")
+	)
+	(pad "" np_thru_hole circle
+		(at -7.62 5.08)
+		(size 1.8 1.8)
+		(drill 1.8)
+		(layers "*.Cu" "*.Mask")
+		(uuid "4895847d-fafd-4b65-8197-e6f1dd8ef452")
+	)
+	(pad "" np_thru_hole circle
+		(at -6.35 2.54)
+		(size 3 3)
+		(drill 3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "39628b31-efbd-4f06-9b04-6ed7f35a81ad")
+	)
+	(pad "" np_thru_hole circle
+		(at -2.54 5.08)
+		(size 4 4)
+		(drill 4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "88990bd3-efbe-4807-a7f6-11800b093880")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 3 3)
+		(drill 3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "f55407c7-ec8a-4e6c-8f41-0b21b0c32bb5")
+	)
+	(pad "" np_thru_hole circle
+		(at 2.54 5.08)
+		(size 1.8 1.8)
+		(drill 1.8)
+		(layers "*.Cu" "*.Mask")
+		(uuid "2e96b7f9-61dc-4888-923a-a9a588a19c86")
+	)
+	(pad "" np_thru_hole circle
+		(at 5.7 -6.82)
+		(size 4 4)
+		(drill 4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "5dd63d85-f468-4520-86b9-3bbe36da9166")
+	)
+	(pad "" np_thru_hole circle
+		(at 5.7 16.98)
+		(size 4 4)
+		(drill 4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "59b5b554-1fcd-4ab1-bef3-242a4e3f1539")
+	)
+	(pad "1" smd roundrect
+		(at 3.56 0)
+		(size 2.5 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "a1014daf-5716-4307-98ab-47ff696f113b")
+	)
+	(pad "2" smd roundrect
+		(at -9.91 2.54)
+		(size 2.5 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "93784a58-38ed-47eb-bfce-2e5dd71172be")
+	)
+	(embedded_fonts no)
+	(model "${CUSTOM_PARTS_LIBRARY_DIR}/parts.3dshapes/CPG151101S11.step"
+		(offset
+			(xyz -3.175 -1.275 -1.6)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -180 -180)
+		)
+	)
+)
